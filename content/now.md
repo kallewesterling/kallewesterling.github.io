@@ -31,7 +31,7 @@ And three that go back to my research roots:
 
 - [The Werkroom](/the-werkroom/), every season of every *Drag Race* franchise as open data, models and a dashboard, including a "What if?" mode that replays a season with different results.
 - **CAMP** (*Chronicle of Artists, Moments & Performances*), a database of drag performance and performers, from the nineteenth-century female impersonators to today's scene. It starts from my earlier research, mostly on the US in the 1930s and 1940s: 11,415 appearances of 1,430 performers at 867 venues. Right now I'm working through a large archive of clippings. Not public yet.
-- **Swedish theatre history:** structured data on Stockholm's theatres and what they played, from about 1737 to 1910. It's built from F. A. Dahlgren's 1866 catalogue of Swedish plays, the Royal Dramatic Theatre's repertoire records and the daily press. Every fact keeps its source, and where sources disagree, both claims stay. Not public yet.
+- **Swedish theatre history:** structured data on Stockholm's theatres and what they played, from about 1737 to 1910. It's built from F. A. Dahlgren's 1866 catalogue of Swedish plays, the Royal Dramatic Theatre's repertoire records and the daily press. Every fact keeps its source, and where sources disagree, both claims stay. The data isn't public yet. I'm also writing an article for a theatre journal on scaling theatre history: what research questions this kind of work opens up, and how doing the quantitative side quickly leaves more time for the qualitative.
 
 ## How I'm working
 
