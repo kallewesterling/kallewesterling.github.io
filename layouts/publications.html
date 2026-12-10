@@ -23,6 +23,7 @@
           {{- if eq .type "article" }}<em>{{ .journal }}</em>{{ with .volume }}, {{ . }}{{ end }}{{ with .number }}({{ . }}){{ end }}{{ with .pages }}, pp. {{ . }}{{ end }}
           {{- else if eq .type "incollection" }}In <em>{{ .booktitle }}</em>{{ with .editor }}, ed. {{ . }}{{ end }}{{ with .pages }}, pp. {{ . }}{{ end }}{{ with .publisher }}. {{ . }}{{ end }}
           {{- else if eq .type "book" }}{{ .publisher }}{{ with .location }}, {{ . }}{{ end }}
+          {{- else if eq .type "dataset" }}Dataset{{ with .publisher }}, {{ . }}{{ end }}
           {{- end }}
           {{ with .doi }} · <a href="https://doi.org/{{ . }}">doi:{{ . }}</a>{{ end }}
         </p>

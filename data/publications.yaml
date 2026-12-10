@@ -1,3 +1,14 @@
+- id: westerlingWerkroom2026
+  type: dataset
+  title: "The Werkroom: Drag Race in data"
+  author: "Westerling, Kalle"
+  date: 2026
+  publisher: "Zenodo"
+  doi: "10.5281/zenodo.25055050"
+  html: "https://westerling.nu/the-werkroom/"
+  language: English
+  abbr: Dataset
+
 - id: westerlingQueerMaximalism2022
   type: incollection
   title: "Queer Maximalism, Wildness, and Machine Dazzle's A 24-Decade of Popular Music"
