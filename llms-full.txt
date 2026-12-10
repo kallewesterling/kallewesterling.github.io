@@ -210,10 +210,15 @@ I'm building small tools for the friction I hit in my own teaching:
 - [errata](https://github.com/kallewesterling/errata) and CodexMachina, for catching broken code examples in published courses and docs.
 - [cvediff](https://github.com/kallewesterling/cvediff), for comparing the CVEs in two container images.
 
-And two that go back to my research roots:
+And three that go back to my research roots:
 
 - [The Werkroom](/the-werkroom/), every season of every *Drag Race* franchise as open data, models and a dashboard, including a "What if?" mode that replays a season with different results.
-- A data project on Swedish theatre history.
+- **CAMP** (*Chronicle of Artists, Moments & Performances*), a database of drag performance and performers, from the nineteenth-century female impersonators to today's scene. It starts from my earlier research, mostly on the US in the 1930s and 1940s: 11,415 appearances of 1,430 performers at 867 venues. Right now I'm working through a large archive of clippings. Not public yet.
+- **Swedish theatre history:** structured data on Stockholm's theatres and what they played, from about 1737 to 1910. It's built from F. A. Dahlgren's 1866 catalogue of Swedish plays, the Royal Dramatic Theatre's repertoire records and the daily press. Every fact keeps its source, and where sources disagree, both claims stay. Not public yet.
+
+## How I'm working
+
+The research projects run on a small home server, where several [Claude Code](https://claude.com/claude-code) agents work at once, managed with [herdr](https://herdr.dev). To keep track of them I built a pasture: a 3D view where every agent is a sheep on a floating island, with a speech bubble saying what it's doing. When an agent finishes something long or needs a decision, the pasture sends a note to my phone, and I can answer from there. Each project also has small review pages, where I check what the agents have read before it goes into the data.
 
 
 ## Uses
