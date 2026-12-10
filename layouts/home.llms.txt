@@ -20,6 +20,7 @@ Contact: {{ $p.email }}. {{ $p.contactBlurb }}
 - [Uses]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ .Description }}
 {{- end }}
 - [Academic archive]({{ "archive/" | absURL }}): research on drag, burlesque and queer performance history, and digital humanities teaching.
+- [The Werkroom: Drag Race in data]({{ "the-werkroom/" | absURL }}): every season of every Drag Race franchise, from Wikipedia, as open linked tables, models and a dashboard.
 
 ## Courses
 

@@ -1,7 +1,7 @@
 ---
 title: Now
 description: What Kalle Westerling is working on and thinking about right now.
-updated: 2026-11-27
+updated: 2026-12-10
 outputs: [html, markdown]
 ---
 
@@ -27,4 +27,7 @@ I'm building small tools for the friction I hit in my own teaching:
 - [errata](https://github.com/kallewesterling/errata) and CodexMachina, for catching broken code examples in published courses and docs.
 - [cvediff](https://github.com/kallewesterling/cvediff), for comparing the CVEs in two container images.
 
-And one that goes back to my research roots: a data project on Swedish theatre history.
+And two that go back to my research roots:
+
+- [The Werkroom](/the-werkroom/), every season of every *Drag Race* franchise as open data, models and a dashboard, including a "What if?" mode that replays a season with different results.
+- A data project on Swedish theatre history.
