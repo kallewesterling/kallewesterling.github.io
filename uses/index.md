@@ -1,6 +1,6 @@
 # Uses
 
-Updated November 27, 2026
+Updated December 10, 2026
 
 
 The setup I write, build and demo with. Inspired by [uses.tech](https://uses.tech).
@@ -8,6 +8,7 @@ The setup I write, build and demo with. Inspired by [uses.tech](https://uses.tec
 ## Hardware
 
 - **Laptop:** Lenovo ThinkPad T14 Gen 3, AMD Ryzen 5 PRO 6650U, 16 GB RAM.
+- **Home server:** a small Linux container on a Proxmox box, with a NAS for the scans and photographs my research projects use. It's where the Claude Code agents for my research projects run.
 
 ## Desktop
 
@@ -20,6 +21,8 @@ The setup I write, build and demo with. Inspired by [uses.tech](https://uses.tec
 
 - **Editor:** VS Code.
 - **Agent:** [Claude Code](https://claude.com/claude-code).
+- **Running many agents at once:** [herdr](https://herdr.dev), a terminal workspace manager for AI coding agents, on the home server.
+- **Keeping track of the agents:** my own pasture, a 3D view where each agent is a sheep with a speech bubble saying what it's doing. It sends a note to my phone when an agent needs me, and I can answer from there. It only runs on my own network.
 - **Python:** [uv](https://docs.astral.sh/uv/).
 - **Containers:** Docker.
 

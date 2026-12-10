@@ -214,7 +214,7 @@ And three that go back to my research roots:
 
 - [The Werkroom](/the-werkroom/), every season of every *Drag Race* franchise as open data, models and a dashboard, including a "What if?" mode that replays a season with different results.
 - **CAMP** (*Chronicle of Artists, Moments & Performances*), a database of drag performance and performers, from the nineteenth-century female impersonators to today's scene. It starts from my earlier research, mostly on the US in the 1930s and 1940s: 11,415 appearances of 1,430 performers at 867 venues. Right now I'm working through a large archive of clippings. Not public yet.
-- **Swedish theatre history:** structured data on Stockholm's theatres and what they played, from about 1737 to 1910. It's built from F. A. Dahlgren's 1866 catalogue of Swedish plays, the Royal Dramatic Theatre's repertoire records and the daily press. Every fact keeps its source, and where sources disagree, both claims stay. Not public yet.
+- **Swedish theatre history:** structured data on Stockholm's theatres and what they played, from about 1737 to 1910. It's built from F. A. Dahlgren's 1866 catalogue of Swedish plays, the Royal Dramatic Theatre's repertoire records and the daily press. Every fact keeps its source, and where sources disagree, both claims stay. The data isn't public yet. I'm also writing an article for a theatre journal on scaling theatre history: what research questions this kind of work opens up, and how doing the quantitative side quickly leaves more time for the qualitative.
 
 ## How I'm working
 
@@ -229,6 +229,7 @@ The setup I write, build and demo with. Inspired by [uses.tech](https://uses.tec
 ## Hardware
 
 - **Laptop:** Lenovo ThinkPad T14 Gen 3, AMD Ryzen 5 PRO 6650U, 16 GB RAM.
+- **Home server:** a small Linux container on a Proxmox box, with a NAS for the scans and photographs my research projects use. It's where the Claude Code agents for my research projects run.
 
 ## Desktop
 
@@ -241,6 +242,8 @@ The setup I write, build and demo with. Inspired by [uses.tech](https://uses.tec
 
 - **Editor:** VS Code.
 - **Agent:** [Claude Code](https://claude.com/claude-code).
+- **Running many agents at once:** [herdr](https://herdr.dev), a terminal workspace manager for AI coding agents, on the home server.
+- **Keeping track of the agents:** my own pasture, a 3D view where each agent is a sheep with a speech bubble saying what it's doing. It sends a note to my phone when an agent needs me, and I can answer from there. It only runs on my own network.
 - **Python:** [uv](https://docs.astral.sh/uv/).
 - **Containers:** Docker.
 
