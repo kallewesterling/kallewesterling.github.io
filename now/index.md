@@ -1,6 +1,6 @@
 # Now
 
-Updated November 27, 2026
+Updated December 10, 2026
 
 
 This is a [now page](https://nownownow.com/about): what I'd tell a friend I hadn't seen in a year.
@@ -25,5 +25,8 @@ I'm building small tools for the friction I hit in my own teaching:
 - [errata](https://github.com/kallewesterling/errata) and CodexMachina, for catching broken code examples in published courses and docs.
 - [cvediff](https://github.com/kallewesterling/cvediff), for comparing the CVEs in two container images.
 
-And one that goes back to my research roots: a data project on Swedish theatre history.
+And two that go back to my research roots:
+
+- [The Werkroom](/the-werkroom/), every season of every *Drag Race* franchise as open data, models and a dashboard, including a "What if?" mode that replays a season with different results.
+- A data project on Swedish theatre history.
 
