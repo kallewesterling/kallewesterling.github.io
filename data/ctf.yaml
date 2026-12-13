@@ -1,4 +1,4 @@
-# Capture-the-flag and game formats, shown in the "Games" section on the homepage.
+# Capture-the-flag and game formats: compact cards on the homepage, in full on /games/
 # color: violet | coral | teal | sun | sky
 intro: >-
   Some security lessons only stick when you do them yourself, against the
