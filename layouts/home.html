@@ -93,20 +93,7 @@
     </li>
     {{- end }}
   </ul>
-  <div class="papers">
-    <p class="eyebrow">Papers about the software</p>
-    <ul class="pub-list">
-      {{- range $os.papers }}
-      <li class="paper">
-        <span class="tag tag-{{ lower .kind }}">{{ .kind }}</span>
-        <div>
-          <p class="pub-title"><a href="{{ .url }}">{{ .title }}<span class="arrow" aria-hidden="true">↗</span></a></p>
-          <p class="meta">{{ .venue }} · {{ .year }}</p>
-        </div>
-      </li>
-      {{- end }}
-    </ul>
-  </div>
+  <p class="section-more"><a class="btn btn-ghost" href="/publications/#software-papers">{{ len $os.papers }} papers about the software<span aria-hidden="true"> →</span></a></p>
 </section>
 
 <section id="talks" class="section wrap" data-accent="coral">
@@ -116,45 +103,11 @@
     <p class="section-sub">Live demos, hands-on workshops and the occasional capture-the-flag event.</p>
   </header>
   {{- $talks := sort (partial "talks-sorted.html" .) "key" "desc" }}
-  <div class="topic-filter" role="group" aria-label="Filter talks by topic">
-    <button class="topic is-active" type="button" data-topic="" aria-pressed="true">All<span class="topic-n">{{ len $talks }}</span></button>
-    {{- range hugo.Data.topics }}
-    {{- $id := .id }}{{ $n := 0 }}
-    {{- range $talks }}{{ if in (.talk.topics | default slice) $id }}{{ $n = add $n 1 }}{{ end }}{{ end }}
-    <button class="topic" type="button" data-topic="{{ $id }}" data-color="{{ .color }}" aria-pressed="false">{{ .name }}<span class="topic-n">{{ $n }}</span></button>
-    {{- end }}
-  </div>
   <ol class="talks">
-    {{- range $talks }}{{ partial "talk-item.html" . }}{{ end }}
+    {{- range first 5 $talks }}{{ partial "talk-item.html" . }}{{ end }}
   </ol>
-  {{- with hugo.Data.events }}
-  <div class="circuit">
-    <p class="eyebrow">Also on the {{ .year }} conference circuit</p>
-    <ul class="circuit-list">
-      {{- range $i, $e := .items }}
-      <li class="chip c{{ mod $i 5 }}">{{ $e.name }}<span>{{ $e.city }}</span></li>
-      {{- end }}
-    </ul>
-  </div>
-  {{- end }}
-  <dialog class="player" aria-labelledby="player-title">
-    <div class="player-head">
-      <p class="eyebrow">Recording</p>
-      <h3 id="player-title" class="player-title"></h3>
-      <a class="player-yt" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
-      <button class="player-close" type="button" aria-label="Close video">✕</button>
-    </div>
-    <div class="player-body">
-      <div class="player-video"><div id="player-frame"></div></div>
-      <aside class="player-transcript" aria-label="Transcript">
-        <div class="transcript-head">
-          <span>Transcript</span>
-          <span class="transcript-note">Auto-generated · click a line to jump</span>
-        </div>
-        <ol class="transcript-lines"></ol>
-      </aside>
-    </div>
-  </dialog>
+  <p class="section-more"><a class="btn btn-ghost" href="/talks/">All {{ len $talks }} talks and workshops, by topic<span aria-hidden="true"> →</span></a></p>
+  {{ partial "player.html" . }}
 </section>
 
 <section id="games" class="section wrap" data-accent="sun">
@@ -164,22 +117,8 @@
     <h2>Capture the flag, and other ways to learn by breaking things</h2>
     <p class="section-sub">{{ $g.intro }}</p>
   </header>
-  <ul class="why">
-    {{- range $i, $w := $g.why }}
-    <li><span class="why-n">0{{ add $i 1 }}</span><h3>{{ $w.title }}</h3><p>{{ $w.body }}</p></li>
-    {{- end }}
-  </ul>
-  <ul class="cards">
-    {{- range $g.formats }}
-    <li class="card" data-color="{{ .color }}">
-      <p class="card-kind">{{ .kind }}</p>
-      <h3 class="card-title">{{ .name }}</h3>
-      <p class="card-body">{{ .summary }}</p>
-      {{- with .editions }}<ul class="stack">{{ range . }}<li>{{ . }} edition</li>{{ end }}</ul>{{ end }}
-      {{- with .played }}<p class="card-links"><span class="played">Played in {{ . }}</span></p>{{ end }}
-    </li>
-    {{- end }}
-  </ul>
+  {{ partial "game-cards.html" (dict "formats" $g.formats "full" false) }}
+  <p class="section-more"><a class="btn btn-ghost" href="/games/">More about the games<span aria-hidden="true"> →</span></a></p>
   <div class="ctf-cta">
     <p>{{ $g.cta }}</p>
     <a class="btn btn-primary" href="#contact">Bring a CTF to your event</a>
@@ -200,58 +139,8 @@
     {{- end }}
   </ul>
 
-  <div class="xp">
-    <ol class="chapters">
-      {{- range $xp.chapters }}
-      <li class="chapter" data-color="{{ .color }}">
-        <header class="chapter-head">
-          <span class="chapter-years">{{ .years }}</span>
-          <h3 class="chapter-name">{{ .name }}</h3>
-          {{ with .carried }}<p class="chapter-carried">{{ . }}</p>{{ end }}
-        </header>
-        <ol class="roles">
-          {{- range .roles }}
-          <li class="role-item{{ if .current }} is-current{{ end }}">
-            <div class="role-head">
-              <h4>{{ .title }}</h4>
-              {{ with .years }}<span class="role-years">{{ . }}</span>{{ end }}
-            </div>
-            <p class="role-org">{{ .org }}</p>
-            {{- with .highlights }}
-            <ul class="role-highlights">
-              {{- range . }}<li>{{ . }}</li>{{ end }}
-            </ul>
-            {{- end }}
-          </li>
-          {{- end }}
-        </ol>
-      </li>
-      {{- end }}
-    </ol>
-
-    <aside class="xp-side">
-      {{- with $xp.education }}
-      <div class="side-card">
-        <p class="eyebrow">Education</p>
-        {{- range . }}<p><strong>{{ .degree }}</strong><br>{{ .org }}{{ with .years }}, {{ . }}{{ end }}</p>{{ end }}
-      </div>
-      {{- end }}
-      {{- with $xp.certifications }}
-      <div class="side-card">
-        <p class="eyebrow">Recent certifications</p>
-        <ul class="cert-list">
-          {{- range . }}<li><strong>{{ .name }}</strong><span>{{ .issuer }} · {{ .year }}</span></li>{{ end }}
-        </ul>
-      </div>
-      {{- end }}
-      {{- with $xp.languages }}
-      <div class="side-card">
-        <p class="eyebrow">Languages</p>
-        <ul class="lang-list">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-      </div>
-      {{- end }}
-    </aside>
-  </div>
+  {{ partial "xp-chapters.html" (dict "chapters" $xp.chapters "full" false) }}
+  <p class="section-more"><a class="btn btn-ghost" href="/cv/">Full CV: every role, education, certifications and languages<span aria-hidden="true"> →</span></a></p>
 </section>
 
 <section id="archive" class="section wrap" data-accent="sun">
@@ -291,6 +180,7 @@
     <div class="more-me">
       <p class="eyebrow">More about me</p>
       <ul>
+        <li><a href="/cv/"><strong>CV</strong><span>Every role, education and certifications</span></a></li>
         <li><a href="/now/"><strong>Now</strong><span>What I'm working on at the moment</span></a></li>
         <li><a href="/uses/"><strong>Uses</strong><span>The hardware and tools I build and demo with</span></a></li>
         <li><a href="/llms.txt"><strong>llms.txt</strong><span>This site as plain text, for language models</span></a></li>

@@ -19,6 +19,9 @@ Contact: {{ $p.email }}. {{ $p.contactBlurb }}
 {{- with site.GetPage "/uses" }}
 - [Uses]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ .Description }}
 {{- end }}
+- [Talks and workshops]({{ "talks/" | absURL }}): every talk, demo and workshop, by topic, with recordings.
+- [Games]({{ "games/" | absURL }}): the capture-the-flag events and security card games I design and run.
+- [CV]({{ "cv/" | absURL }}): every role, education, certifications and languages.
 - [Academic archive]({{ "archive/" | absURL }}): research on drag, burlesque and queer performance history, and digital humanities teaching.
 - [The Werkroom: Drag Race in data]({{ "the-werkroom/" | absURL }}): every season of every Drag Race franchise, from Wikipedia, as open linked tables, models and a dashboard.
 

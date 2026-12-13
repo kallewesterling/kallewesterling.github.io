@@ -1,0 +1,28 @@
+{{- /* Career chapters. full: false leaves out each role's highlights. */ -}}
+<ol class="chapters{{ if not .full }} is-compact{{ end }}">
+  {{- range .chapters }}
+  <li class="chapter" data-color="{{ .color }}">
+    <header class="chapter-head">
+      <span class="chapter-years">{{ .years }}</span>
+      <h3 class="chapter-name">{{ .name }}</h3>
+      {{ with .carried }}<p class="chapter-carried">{{ . }}</p>{{ end }}
+    </header>
+    <ol class="roles">
+      {{- range .roles }}
+      <li class="role-item{{ if .current }} is-current{{ end }}">
+        <div class="role-head">
+          <h4>{{ .title }}</h4>
+          {{ with .years }}<span class="role-years">{{ . }}</span>{{ end }}
+        </div>
+        <p class="role-org">{{ .org }}</p>
+        {{- if $.full }}{{ with .highlights }}
+        <ul class="role-highlights">
+          {{- range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{- end }}{{ end }}
+      </li>
+      {{- end }}
+    </ol>
+  </li>
+  {{- end }}
+</ol>

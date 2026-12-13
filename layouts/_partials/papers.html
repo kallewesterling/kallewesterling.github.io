@@ -1,0 +1,11 @@
+<ul class="pub-list">
+  {{- range hugo.Data.opensource.papers }}
+  <li class="paper">
+    <span class="tag tag-{{ lower .kind }}">{{ .kind }}</span>
+    <div>
+      <p class="pub-title"><a href="{{ .url }}">{{ .title }}<span class="arrow" aria-hidden="true">↗</span></a></p>
+      <p class="meta">{{ .venue }} · {{ .year }}</p>
+    </div>
+  </li>
+  {{- end }}
+</ul>

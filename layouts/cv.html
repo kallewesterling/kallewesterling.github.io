@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{- $p := hugo.Data.profile }}
+{{- $xp := hugo.Data.experience }}
+<section class="section wrap page-section" data-accent="teal">
+  <header class="page-head section-head">
+    <p class="eyebrow"><a href="/#experience">Experience</a></p>
+    <h1>{{ or .Params.heading .Title }}</h1>
+    <p class="section-sub">{{ $p.intro2 }}</p>
+  </header>
+  <div class="xp">
+    {{ partial "xp-chapters.html" (dict "chapters" $xp.chapters "full" true) }}
+    <aside class="xp-side">
+      {{- with $xp.education }}
+      <div class="side-card">
+        <p class="eyebrow">Education</p>
+        {{- range . }}<p><strong>{{ .degree }}</strong><br>{{ .org }}{{ with .years }}, {{ . }}{{ end }}</p>{{ end }}
+      </div>
+      {{- end }}
+      {{- with $xp.certifications }}
+      <div class="side-card">
+        <p class="eyebrow">Recent certifications</p>
+        <ul class="cert-list">
+          {{- range . }}<li><strong>{{ .name }}</strong><span>{{ .issuer }} · {{ .year }}</span></li>{{ end }}
+        </ul>
+      </div>
+      {{- end }}
+      {{- with $xp.languages }}
+      <div class="side-card">
+        <p class="eyebrow">Languages</p>
+        <ul class="lang-list">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      </div>
+      {{- end }}
+    </aside>
+  </div>
+</section>
+{{ end }}

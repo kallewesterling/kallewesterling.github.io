@@ -1,0 +1,32 @@
+{{ define "main" }}
+<section class="section wrap page-section" data-accent="coral">
+  <header class="page-head section-head">
+    <p class="eyebrow"><a href="/#talks">Talks and workshops</a></p>
+    <h1>{{ or .Params.heading .Title }}</h1>
+    {{ with .Description }}<p class="section-sub">{{ . }}</p>{{ end }}
+  </header>
+  {{- $talks := sort (partial "talks-sorted.html" .) "key" "desc" }}
+  <div class="topic-filter" role="group" aria-label="Filter talks by topic">
+    <button class="topic is-active" type="button" data-topic="" aria-pressed="true">All<span class="topic-n">{{ len $talks }}</span></button>
+    {{- range hugo.Data.topics }}
+    {{- $id := .id }}{{ $n := 0 }}
+    {{- range $talks }}{{ if in (.talk.topics | default slice) $id }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+    <button class="topic" type="button" data-topic="{{ $id }}" data-color="{{ .color }}" aria-pressed="false">{{ .name }}<span class="topic-n">{{ $n }}</span></button>
+    {{- end }}
+  </div>
+  <ol class="talks">
+    {{- range $talks }}{{ partial "talk-item.html" . }}{{ end }}
+  </ol>
+  {{- with hugo.Data.events }}
+  <div class="circuit">
+    <p class="eyebrow">Also on the {{ .year }} conference circuit</p>
+    <ul class="circuit-list">
+      {{- range $i, $e := .items }}
+      <li class="chip c{{ mod $i 5 }}">{{ $e.name }}<span>{{ $e.city }}</span></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+  {{ partial "player.html" . }}
+</section>
+{{ end }}

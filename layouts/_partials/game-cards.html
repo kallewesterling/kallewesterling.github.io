@@ -1,0 +1,14 @@
+{{- /* Game format cards. full: false shows the kind, name and where it was played only. */ -}}
+<ul class="cards">
+  {{- range .formats }}
+  <li class="card" data-color="{{ .color }}">
+    <p class="card-kind">{{ .kind }}</p>
+    <h3 class="card-title">{{ .name }}</h3>
+    {{- if $.full }}
+    <p class="card-body">{{ .summary }}</p>
+    {{- with .editions }}<ul class="stack">{{ range . }}<li>{{ . }} edition</li>{{ end }}</ul>{{ end }}
+    {{- end }}
+    {{- with .played }}<p class="card-links"><span class="played">Played in {{ . }}</span></p>{{ end }}
+  </li>
+  {{- end }}
+</ul>

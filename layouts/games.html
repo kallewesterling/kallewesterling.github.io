@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $g := hugo.Data.ctf }}
+<section class="section wrap page-section" data-accent="sun">
+  <header class="page-head section-head">
+    <p class="eyebrow"><a href="/#games">Games</a></p>
+    <h1>{{ or .Params.heading .Title }}</h1>
+    <p class="section-sub">{{ $g.intro }}</p>
+  </header>
+  <ul class="why">
+    {{- range $i, $w := $g.why }}
+    <li><span class="why-n">0{{ add $i 1 }}</span><h3>{{ $w.title }}</h3><p>{{ $w.body }}</p></li>
+    {{- end }}
+  </ul>
+  {{ partial "game-cards.html" (dict "formats" $g.formats "full" true) }}
+  <div class="ctf-cta">
+    <p>{{ $g.cta }}</p>
+    <a class="btn btn-primary" href="/#contact">Bring a CTF to your event</a>
+  </div>
+</section>
+{{ end }}
