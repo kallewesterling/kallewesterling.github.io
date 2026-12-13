@@ -1,0 +1,7 @@
+# Everything on westerling.nu may be crawled, including the project sites
+# GitHub Pages serves under it (/the-werkroom/, /session-pacer/, ...).
+User-agent: *
+Allow: /
+
+Sitemap: https://westerling.nu/sitemap.xml
+Sitemap: https://westerling.nu/the-werkroom/sitemap.xml
