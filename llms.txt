@@ -14,6 +14,9 @@ Contact: kallewesterling@gmail.com. For talks, workshops, podcasts and anything 
 - [Home](https://westerling.nu/): courses, tools, open source, talks, games and CTFs, experience and contact.
 - [Now](https://westerling.nu/now/index.md): What Kalle Westerling is working on and thinking about right now.
 - [Uses](https://westerling.nu/uses/index.md): The hardware, software and tools Kalle Westerling uses for building, teaching and demoing.
+- [Talks and workshops](https://westerling.nu/talks/): every talk, demo and workshop, by topic, with recordings.
+- [Games](https://westerling.nu/games/): the capture-the-flag events and security card games I design and run.
+- [CV](https://westerling.nu/cv/): every role, education, certifications and languages.
 - [Academic archive](https://westerling.nu/archive/): research on drag, burlesque and queer performance history, and digital humanities teaching.
 - [The Werkroom: Drag Race in data](https://westerling.nu/the-werkroom/): every season of every Drag Race franchise, from Wikipedia, as open linked tables, models and a dashboard.
 

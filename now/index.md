@@ -13,7 +13,7 @@ I live in Madrid, and have for about a year. Before that I lived in Stockholm, N
 
 I'm a Staff Developer Relations Engineer at [Chainguard](https://www.chainguard.dev), wrapping up a busy 2026 on the conference circuit in Europe and the U.S.
 
-- **Capture the flag season.** In the past few weeks I've run Operation Lockdown in Paris and an advanced edition in Dresden, and Faithful by Default with Somerford in London. [More about the games](/#games).
+- **Capture the flag season.** In the past few weeks I've run Operation Lockdown in Paris and an advanced edition in Dresden, and Faithful by Default with Somerford in London. [More about the games](/games/).
 - **Learning Labs.** Monthly live workshops on secure agent workflows. The next one, on 17 December, is about getting fewer CVEs into agent-built code.
 - **Courses.** Still writing courses and learning paths for [Chainguard Courses](https://courses.chainguard.dev).
 
