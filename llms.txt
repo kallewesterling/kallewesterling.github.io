@@ -42,7 +42,7 @@ Contact: kallewesterling@gmail.com. For talks, workshops, podcasts and anything 
 ## Recent talks and workshops
 
 - 2026-12 · Workshop: Learning Lab: Fewer CVEs in agent-built code, Chainguard Learning Labs · Online (upcoming)
-- 2026-11 · Workshop: [Learning Lab: Secure-by-default agent workflows](https://www.chainguard.dev/events/learning-labs-secure-by-default-agent-workflows), Chainguard Learning Labs · Online
+- 2026-11 · Workshop: [Learning Lab: Secure-by-default agent workflows](https://www.youtube.com/watch?v=kCDktznWzfo), Chainguard Learning Labs · Online (recording)
 - 2026-11 · Workshop: Faithful by Default: a capture-the-flag workshop, Chainguard × Somerford · London
 - 2026-11 · Workshop: Operation Lockdown CTF, advanced edition, SVA partner event · Dresden
 - 2026-10 · Talk: Fixing a critical CVE without the major-version upgrade, JFrog swampUP Europe · Barcelona
