@@ -1,0 +1,1042 @@
+[
+ {
+  "start": 5.8,
+  "text": "Hello everyone. I hope you can see and hear me. Can I get a little thumbs up in the chat maybe from everyone? I see that people are still trickling into our event here at LRA says thumbs up. That's great. Thank you Kristoff as well."
+ },
+ {
+  "start": 23.9,
+  "text": "Welcome everyone. We'll wait for just a few more seconds to get started today."
+ },
+ {
+  "start": 30.1,
+  "text": "I would love it if people would drop in the chat. I see that some people have already started dropping where you're coming in from. California, New York, I see Canada, Seattle, Denmark."
+ },
+ {
+  "start": 43.0,
+  "text": "Please feel free to drop in the chat where you're coming in from. Houston, Texas. Very nice. Romania, we're all over. Look at this. Canada, Switzerland, great. California, great to have you. Oh, Brazil, look at that. And a rainy San Francisco. We had"
+ },
+ {
+  "start": 58.9,
+  "text": "a rainy Denmark here as well yesterday. So, Brazil, great to see you in there. Okay, so let's get started here today then because we are one minute over our time."
+ },
+ {
+  "start": 76.2,
+  "text": "So, hello everyone and a formal welcome to our learning labs. I'm Kalle Westerling, a staff developer relations engineer at Chainguard. And as you can see on the screen there, I'm based in Madrid normally. Today I am in a"
+ },
+ {
+  "start": 89.5,
+  "text": "hotel room in Denmark. And so we're praying to the gods and goddesses that our hotel Wi-Fi will hold up for the entirety of our session together. I've worked as an engineer on open-source research software before"
+ },
+ {
+  "start": 104.9,
+  "text": "joining Chainguard. I put that on our little screen as well so that you have some background to me. If you will you can find me on LinkedIn using the QR code. So feel free to add me there if you have any questions that"
+ },
+ {
+  "start": 118.3,
+  "text": "we're not going to get to today or if you come up with something afterwards and you think, \"Oh no, I wish I would have asked that.\" Feel free to do so."
+ },
+ {
+  "start": 127.2,
+  "text": "So what will we do in the next hour? Our learning lab today, like every learning lab, is a hands-on exercise. We're going to be doing live demoing. And I invite you to follow along with me as we sign up for our free starter plan"
+ },
+ {
+  "start": 141.0,
+  "text": "of our products. Feel free also to drop any questions in the chat as we go and we'll make sure to pick those up at the end of the day. And this is how the session will be structured today as you see on stage here on the on the"
+ },
+ {
+  "start": 155.3,
+  "text": "slides. By the end of the hour, you will have Chainguard checks running on a pull request in your own GitHub repo."
+ },
+ {
+  "start": 160.8,
+  "text": "You will have watched a coding agent work inside of Chainguard Workspaces and you will also have earned a skill badge that you can share on LinkedIn. And we're even going to do the link the badge together at the end so you don't"
+ },
+ {
+  "start": 173.3,
+  "text": "have to remember to do it after the workshop and then you can share it out to everyone. So that's very exciting. Okay, so our first hands-on exercise we're going to dive right into it. How do you get set up? I just"
+ },
+ {
+  "start": 188.1,
+  "text": "want to get you on board with all of this already so you can get started while we're talking through things here today. And I'm going to move this window out of the way so I can see you."
+ },
+ {
+  "start": 199.1,
+  "text": "So the first step for you is to go to our console.chainguard.dev/signup. You can also just go to Chainguard.dev and click sign up for free. And that's going to take you to our console that looks something like this. And you will"
+ },
+ {
+  "start": 214.6,
+  "text": "see that it's a very simple sign up box. You can either sign up with either of these products down here or you can put your email in there. It can be a personal email, it can be your professional email. We just want you to"
+ },
+ {
+  "start": 226.8,
+  "text": "get started today. So, make sure that you start that process already right on right now and then we will get going with that in just a little bit."
+ },
+ {
+  "start": 237.4,
+  "text": "After you've signed up on our console, you're going to need to install chainctl, which is our CLI tool. That's done on a Mac and Linux using brew install. And on Windows, you can use scoop. If you do go to"
+ },
+ {
+  "start": 251.8,
+  "text": "chainguard.dev/docs, and I'm sure Algar can put the links in the chat as well. Then you can read about how to it for all the different operating systems that you might be using just to make sure that you have that all set up and then we're"
+ },
+ {
+  "start": 268.5,
+  "text": "going to copy the sample repo from the template and run chainctl develop init. We're going to do that all together."
+ },
+ {
+  "start": 274.4,
+  "text": "So that's the whole signup. We're going to get to those parts but I wanted you to get rolling on the signup already so that we make sure that you're ready to go once we get hands on keyboards."
+ },
+ {
+  "start": 285.5,
+  "text": "Two things to know before we get started really full on here. Slides with the icon that you can see there cover most of what the quiz for the badge asks. So you will want to pay extra attention to that. Obviously we're also going to have"
+ },
+ {
+  "start": 301.4,
+  "text": "some questions on the hands-on lab as well. So there are six questions in total. It's not very difficult, but as long as you're following along today and it will be great. And if you stay to the end, you can share the badge"
+ },
+ {
+  "start": 314.7,
+  "text": "and I promise you that everyone who shares their badge on LinkedIn today is going to get a repost from our developer relations team here, our DevRel team at Chainguard. And so really exciting times for you to get some"
+ },
+ {
+  "start": 326.7,
+  "text": "visibility as well. So before we get started, I we put some what is it? Not quizzes, but we put some polls in the in the in the window here, and you should have access to that through the chat. And we're"
+ },
+ {
+  "start": 341.7,
+  "text": "asking do you use GitHub actions day-to-day and which coding agents do you use? And I see some people have already started voting if you can access those and fill those out that would be great. We want to have a little"
+ },
+ {
+  "start": 355.0,
+  "text": "look here and see I see the votes coming in now. So if you click on the polls it's really exciting to see and see that there's quite a lot of coding agents being used. Quite a few of you are using GitHub actions as well."
+ },
+ {
+  "start": 369.6,
+  "text": "A very very large majority of you. This is great. So feel free to pop that into the chat. Oh yeah, there might be other coding agents and other tools that you're not using. Feel free to drop those in"
+ },
+ {
+  "start": 385.8,
+  "text": "the chat as well. It's it will be interesting to see. So, you should also Oh, yes, Algreap did post all of the steps that you have in there. So, that's great. If you want to get start started setting up while I talk,"
+ },
+ {
+  "start": 403.4,
+  "text": "you can do that. If you would rather just follow along for now, that's completely fine as well. So, I'm going to start talking a little bit."
+ },
+ {
+  "start": 412.3,
+  "text": "We're going to cover some things here today and then we're going to get to the hands-on part in just a few minutes."
+ },
+ {
+  "start": 418.5,
+  "text": "But to get us kicked off today, I wanted to talk a little bit about the problem that we're all facing. And many of you may already know some of this, but I want to level our understanding a little bit so that everyone in the room is"
+ },
+ {
+  "start": 428.8,
+  "text": "on the same page. So, if you start with last week on November 10th, someone took nearly 5,000 stolen GitHub accounts and used them to push a CI secrets stealer called WFX into other people's repositories. And it ran in at least"
+ },
+ {
+  "start": 443.4,
+  "text": "1,800 of those. It didn't break into GitHub. It didn't compromise a single package. It just added one step to a workflow and the runner did the rest. It handed over every secret cloud credential and AI key that this work"
+ },
+ {
+  "start": 457.1,
+  "text": "workflow could reach. And then it deleted the run and its logs. So most of the victims still haven't noticed that it ran. It's only like a missing run number is the as the only trace in the logs. And so that's what you"
+ },
+ {
+  "start": 470.6,
+  "text": "need to look out for if you're interested in seeing what happened. And this isn't a one-off. In March of last year, the tj-actions/changed-files action was rewritten to print secrets into the build logs of every repo that"
+ },
+ {
+  "start": 483.8,
+  "text": "used it. In September, I know this is depressing by the way, so just bear with me. In September, the Shai-Hulud self-replicating npm worm, which beyond its local scripts also planted a GitHub actions workflow in its victims repos to"
+ },
+ {
+  "start": 498.1,
+  "text": "pull their secrets out. And of course, then we had Shai-Hulud 2.0 returning in November that year, followed by a number of smaller mini Shai-Hulud waves this year. And then this March, the Trivy GitHub action, the security scanner had"
+ },
+ {
+  "start": 511.0,
+  "text": "its version tags pointed at a credential stealer ran in every pipeline that ran the scanner. Famously, LiteLLM was one of those. And only last month, GhostAction returned with a big spike after having been first discovered in"
+ },
+ {
+  "start": 523.8,
+  "text": "September of last year. And it hit about 1,900 accounts and something like 30,000 repositories. And then now WFX loot. And you know, by the time that we're recording this or we're watching this, who knows, you know, if you're"
+ },
+ {
+  "start": 539.5,
+  "text": "watching this later, there's probably going to have been more of them added to this timeline. And of course, this is not all the supply chain attacks. These are just some of them. And all of these, of course, go after the runner."
+ },
+ {
+  "start": 551.0,
+  "text": "So why does everyone go after that? Well, that is because that's where the good stuff is, right? Code you didn't write runs next to your GitHub tokens, your cloud keys, your registry tokens, your AI keys. Nothing stops it from"
+ },
+ {
+  "start": 566.2,
+  "text": "sending them anywhere, right? On the internet and some of these attacks memory for whatever has leaked in those, which of course like you know accidentally an AI agent might have popped something out into your shell"
+ },
+ {
+  "start": 581.6,
+  "text": "history. So that's your CI workflows compromised and now you can add agents to the mix."
+ },
+ {
+  "start": 587.3,
+  "text": "So your coding agents are able to run on your machine as you with all of your keys and it installs packages you didn't choose, run scripts you didn't read. It loads skills that you know strangers wrote and then can reach"
+ },
+ {
+  "start": 599.4,
+  "text": "anything that your laptop can reach. So now we have CI and agents and then we're adding skills on top of that. So, in February, researchers scanned about 4,000 public agent skills, and one in seven had a critical issue, and 76 were"
+ },
+ {
+  "start": 614.1,
+  "text": "outright malicious. They told the agent to download binaries or send credentials to an attacker. And this is the same pattern that we saw in the other attacks so far, just one step earlier, right?"
+ },
+ {
+  "start": 625.9,
+  "text": "Whatever your agent writes on that laptop goes straight into the pipeline that we talked about. So, there's sort of piling troubles on top of each other."
+ },
+ {
+  "start": 634.0,
+  "text": "And what do all of these have in common then? Well, it's three things, right? Someone else's code, an action, a package, a skill, a code the agent wrote. It's sitting alongside long-lived secrets in the same you know, the"
+ },
+ {
+  "start": 647.9,
+  "text": "tokens and the keys are right there available for this code to reach. And then there's a network that lets it reach anywhere on online, right? WFX loot needed all three. So did all of the other ones on that timeline. So take"
+ },
+ {
+  "start": 662.5,
+  "text": "away any one of those and the attack doesn't work and that's the security problem. There is one other problem here which is the second one that I'm going to talk briefly about and it's the one that you I'm 100% sure feel every"
+ },
+ {
+  "start": 675.8,
+  "text": "day. CI is slow and our agents are making it slower and less reliable. GitHub's Octoverse report says that agents started more than 40% of pull requests in September and it was up from 17% in March. And so we're seeing"
+ },
+ {
+  "start": 691.4,
+  "text": "this extreme growing commit volume here by our agents. And CI wasn't built for this, right? It was built for a person or a team pushing, you know, a few times a day."
+ },
+ {
+  "start": 703.7,
+  "text": "And now every attempt an agent makes is a push, right? Then a queue, then a fresh runner pulling down the repo, the same tools installed again, and then a wait. And then by the time the result comes back, your agent might have lost"
+ },
+ {
+  "start": 715.8,
+  "text": "its train of thought and spends tokens then working out what it was doing. And then you re need to redo that whole loop again. And you know it's another push, another queue, another fresh runner, same tools installed again. And you wait"
+ },
+ {
+  "start": 729.1,
+  "text": "and then you have to do this over and over and over again. And if you're running several agents at once, each in its own work tree, they're all waiting in that same queue. And we actually hit this ourselves, right? At Chainguard,"
+ },
+ {
+  "start": 740.8,
+  "text": "we're not just preaching, we're also you know practicing what we're talking about. One of our busiest repositories went from about 500 merges a day to about 2,000 per day this year."
+ },
+ {
+  "start": 753.1,
+  "text": "And as our engineers put it, people are not typing four times faster. Right? We have four times more pushes, but we don't really type four times faster. And on August 6th, GitHub actions was degraded for nine hours and"
+ },
+ {
+  "start": 768.0,
+  "text": "at the peak, 71% of workflow runs failed. And our engineering team wrote in a blog post that we posted that every day GitHub had a bad day, we had a bad day. So that's the two problems, right? CI holds too much and reaches too far and it's too slow"
+ },
+ {
+  "start": 785.6,
+  "text": "for the way that we write code now. So if you were building CI from scratch today, what would you want? Well, you would want three things. Nothing in it where it's stealing. It should only talk to the places that you tell it to talk"
+ },
+ {
+  "start": 798.0,
+  "text": "to. And it's fast enough that you or your agent can run it before you push, not after. And this is of course how we have been thinking about it at Chainguard. The problem isn't only CI it's anywhere code you didn't write runs"
+ },
+ {
+  "start": 813.3,
+  "text": "next to your keys. It's on your laptop where your agent works in CI where your code gets tested and in the skills you hand your agent. So we split this into sort of three phases here. You might know us for the middle one, containers"
+ },
+ {
+  "start": 826.5,
+  "text": "and libraries. Those are our kind of core offerings. But today is about these other two. Workspaces where you and your agent write code and checks where it gets tested before it ships."
+ },
+ {
+  "start": 838.4,
+  "text": "So workspace is you and your agent a hosted and hardened microVM with no long-lived credentials inside. And checks is CI where every check runs in its own hardened microVM just like the workspaces with no network access until"
+ },
+ {
+  "start": 852.3,
+  "text": "you allow it. And we're going to look at all of this in detail. I also did want to mention that we do have agent skills which is another product where we harden skills before they even reach your agent and we're not going to have time"
+ },
+ {
+  "start": 863.4,
+  "text": "to talk about that today but it's definitely something that you all might be interested in looking at as well."
+ },
+ {
+  "start": 871.1,
+  "text": "So our focus today is Chainguard checks. First at least checks is our is the CI for your GitHub repos right? You define your checks in a file your repo and on every pull request each one runs in its own hardened microVM. You can use"
+ },
+ {
+  "start": 885.7,
+  "text": "it next to GitHub actions or instead of it. It doesn't run your action workflows. So there's nothing to migrate to start with. And of course there are three things that make it different."
+ },
+ {
+  "start": 896.2,
+  "text": "Right? It's fast. Like we said this is mirroring what we said before. It's fast. Each check starts from a warm snapshot. There are no long-lived secrets inside. If a check needs cloud access, it gets a shortlived token for"
+ },
+ {
+  "start": 908.6,
+  "text": "that request and it only reaches the hosts that you list. So a stealer like WFX would have nowhere to send what it finds. So even if it were to find anything, there's nothing inside of there to an endpoint to send to. And"
+ },
+ {
+  "start": 924.9,
+  "text": "we wrote on WFX on our blog. And the point that I would take away from that is this. Instead of reviewing every workflow for what it might do, take away what the runner holds, right? Take away the permissions for it. Try to"
+ },
+ {
+  "start": 938.2,
+  "text": "make this secure by default. If there's nothing in it worth stealing, it matters much less what runs there. And that's what we mean by secure by default, right? And we use this ourselves."
+ },
+ {
+  "start": 948.3,
+  "text": "Like I said, we practice what we preach here. So our own CI runs on check now checks now. So this isn't a lab experiment for us. This is something that we use internally as well. So today you'll get hands-on with checks and"
+ },
+ {
+  "start": 961.5,
+  "text": "we're going to try workspaces together if you want as well. And I think for another learning lab, another deep diving learning lab, we'll spend that on skills at some point in the near future."
+ },
+ {
+  "start": 972.2,
+  "text": "So you all can get some of that information as well. So checks and workspaces are both in beta and as of this week, you're actually able to get them on Chainguard's free starter plan. So that's why we're excited for this as well."
+ },
+ {
+  "start": 985.0,
+  "text": "You get 500 vCPU hours a month for checks and then another 500 for workspaces and it's a free plan, not a trial. So there's no end date. And it's truly a free plan. You don't need to put in a you know a credit card or"
+ },
+ {
+  "start": 998.2,
+  "text": "anything like that when you're signing up. You just need to sign up and have your email in there. So it's really I think it's a really cool thing as a DevRel that you can you know just get started. So, this is a kind of a"
+ },
+ {
+  "start": 1010.8,
+  "text": "last reminder here for signing up for the free plan before we get started. The URL is right there again."
+ },
+ {
+  "start": 1016.6,
+  "text": "Console.Chainguard.dev/signup. So, go to that now in a browser window. Hopefully, not the one in which we have the screen here so you don't miss out. But, that's it. I know your hands and fingers are itching"
+ },
+ {
+  "start": 1032.3,
+  "text": "now to get started with those products and you've been listening patiently now for me to me for too far too long."
+ },
+ {
+  "start": 1038.5,
+  "text": "So, we're going to get going, fire up a terminal, and then, let's start working together. And I'm going to switch over. So, you should now be able to see my terminal. If someone has a little thumbs up, that will be great."
+ },
+ {
+  "start": 1053.6,
+  "text": "So, that I can see that this is actually working. There we go. I see thumbs ups. Very nice. Very, very nice. Right. So you have all seen a terminal before. I'm sure I'm inside of a of a you know a little directory"
+ },
+ {
+  "start": 1072.2,
+  "text": "here. We did put the GH repo command inside of the chat. So you should have access to that. If you run this what this does just to explain it is that it's going to clone into a folder called my lab the"
+ },
+ {
+  "start": 1089.8,
+  "text": "template that we've created which is this Chainguard demo organizations learning labs agent workflows repository and it's going to clone that into your own personal repo that you're going to be working out of"
+ },
+ {
+  "start": 1104.2,
+  "text": "and I'm going to go along with you. This is nothing that you know is strange and I will also just pinpoint that this is what it looks like on the GitHub side. And if you see on the on the right hand side there on the top"
+ },
+ {
+  "start": 1117.4,
+  "text": "right hand side you can also just use this template and you can get that in with your repository that way as well if you don't have access to gh. But now we're back in the in the terminal here and you can see that I cloned it"
+ },
+ {
+  "start": 1131.8,
+  "text": "into my so we have that here. I should mention that why we're using a template, not a fork, is that forks have GitHub actions turned off. And we obviously want to make sure that we see this running. And the pull request"
+ },
+ {
+  "start": 1146.6,
+  "text": "should also go back to the original repo. So we want to make sure that that's correct. Right. So now we've cloned this. We're going to go into my quick look around. So we'll look at the repository. Maybe what we'll do"
+ },
+ {
+  "start": 1159.6,
+  "text": "is to do a ls so that we can actually see everything in there. And you will see that it's a it's really just a small I call it the bookshelf API in Python written with Flask. So for all of you know the nerds in the house"
+ },
+ {
+  "start": 1175.2,
+  "text": "like myself you might want to go into the source directory bookshelf and then just have a very actually we can list that. So we can just have a look at you know what it is. It's just a very simple Flask app that you know imports"
+ },
+ {
+  "start": 1189.7,
+  "text": "some books and presents that to the user. The app is not relevant really for what we're doing today. We just wanted to have something that we're running. What's more important is the fact that we have a normal GitHub"
+ },
+ {
+  "start": 1202.5,
+  "text": "actions workflow set up. So if you do go into your GitHub workflows, let's see workflows/ci.yaml you will see that it's just a one of those that we've all seen a million times. It's all set up with all the build and testing and linting and all"
+ },
+ {
+  "start": 1221.5,
+  "text": "that beautiful stuff that you're looking for in something like this. And inside of the workshop folder in you will find two CI files. And we're going to start with the one called CI.YAML."
+ },
+ {
+  "start": 1234.3,
+  "text": "So this is kind of the basic configuration for the same checks that we would have been running in the other in the other GitHub actions. So, we're going to have a little look at that once we have this all set up. But before we do"
+ },
+ {
+  "start": 1252.0,
+  "text": "that, we want to make sure that we are now all set up. So, you should have run this already, but I'm going to just make sure that you all have this all running. So, chainctl develop init started up. That's how you get work"
+ },
+ {
+  "start": 1266.4,
+  "text": "workspaces and checks set up in your in your computer and connected to this repository in the long run. So when I run that and you can run this along with me as well if you have run it already it's not going to destroy"
+ },
+ {
+  "start": 1281.2,
+  "text": "anything. What it does here is that it's connecting up so it's asking you to sign in your browser and I'm already signed in. You may be as well if you're not going to boot up a browser window and you have to log into Chainguard."
+ },
+ {
+  "start": 1293.4,
+  "text": "We're going to be using that. And then it's going to ask me to select an organization. This is for me because I have a lot of organizations. You probably will not have that. So I'm just going to select my test organization"
+ },
+ {
+  "start": 1304.8,
+  "text": "right here. You will then have to accept terms which obviously I have already done. Link your GitHub which is the GitHub app that we have set up so that you can actually get to the point where you're able to get set up"
+ },
+ {
+  "start": 1321.1,
+  "text": "with the GitHub and act on GitHub for you. So like when we open PRs and all that you will see some effect of what's happening on there. All right. So, oh, and you will also need to turn on the checks and workspaces on"
+ },
+ {
+  "start": 1337.8,
+  "text": "here. So, I just want to make sure that you get that all set up as well. Oh, oh, sorry. I now see the chat here."
+ },
+ {
+  "start": 1347.8,
+  "text": "You're waving. That's strange. Okay, let me reset this then and see if I can fix that for you. Let me drop this one and then I'm going to pop that back in again. Sorry about that everyone. I'm glad that I checked. Let's see. So"
+ },
+ {
+  "start": 1367.0,
+  "text": "sorry. Are you able to see it now? Did that help? Am I getting thumbs ups? Yes. Okay, great. Super. Okay, I'm so sorry about that. I'm going to pop myself in the back. I don't know why that happened, but there we go. Okay, so"
+ },
+ {
+  "start": 1391.9,
+  "text": "sorry. So what we did and I'll just recap really quick. We ran chainctl develop init here to set up the checks and workspaces. That's all that we did."
+ },
+ {
+  "start": 1404.1,
+  "text": "And all that you need to know at this point, right? What that's going to do is that it's going to sign you in so you will get this kind of yes or no answer if you're already signed in."
+ },
+ {
+  "start": 1415.5,
+  "text": "Otherwise, it will boot up a browser window for you. You're going to select your organization that you're in. If you are in more than one Chainguard organization, that's not going to be the case for most of you. You're going"
+ },
+ {
+  "start": 1427.2,
+  "text": "to accept the terms. You're going to link your GitHub. And then you're going to turn on checks and workspaces. And that's all that is needed to do. You're now in you are on the free starter plan."
+ },
+ {
+  "start": 1435.8,
+  "text": "You have your 500 vCPU hours per month for checks and for workspaces. And a run like the one that we're going to do now. It uses maybe a few minutes of that. So you are going to have thousands of runs a month even"
+ },
+ {
+  "start": 1449.7,
+  "text": "on this plan. Are you can I just get a confirm? You are seeing my terminal now, right? So we are all good to go. Because now we want you to make to make sure that you're actually seeing what we're doing."
+ },
+ {
+  "start": 1463.8,
+  "text": "So you should be seeing me now switching over to a new branch. So let's we are inside of the lab, right? So, we're going to add Chainguard checks as a new branch on here. Checks run on pull requests, right? In the"
+ },
+ {
+  "start": 1480.1,
+  "text": "long run, we're going to see how we can run it in other ways, too. But we need a branch to open one of these from. And inside of this branch, we're going to create a new directory called Chainguard."
+ },
+ {
+  "start": 1490.6,
+  "text": "And don't forget the dot. That dot is what we look for when we want to create some kind of config file that Chainguard runs on. And then we're going to copy from the workshop CI.YAML."
+ },
+ {
+  "start": 1502.8,
+  "text": "We're going to copy into Chainguard CI.YAML. There we go. And that's all that you need to do at this point. We have now set up and you if you're doing this on your computer, you can of course, you know, poke around in the CI file if you"
+ },
+ {
+  "start": 1519.7,
+  "text": "want to and have a look at, you know, in detail about what is happening in there. Like I said, it is just, very much structured like you would, envision. And, so we're going to have a quick look at that in"
+ },
+ {
+  "start": 1535.1,
+  "text": "just a second. Actually, before we do that, I going to run this command that's called chainctl checks validate. And this is a very good one. And make sure that you add that final period, which says to val run the validate command"
+ },
+ {
+  "start": 1547.6,
+  "text": "inside of the folder that we're in. So, it's going to look for the Chainguard checks configuration file and then validate and make sure that it is correct. And it is an odd wording here."
+ },
+ {
+  "start": 1557.8,
+  "text": "It says okay, the document lowers that means that the document has been validated and that it will actually run. And so that gives you the confirmation that right, my CI file is all set up and it's all ready to go."
+ },
+ {
+  "start": 1574.3,
+  "text": "And so I hope that you're all able to do that. But then let's have a quick look here at the CI.YAML file. It's nothing crazy and I'm sure you're, you know, quite aware of how a YAML file works, but we'll look through it."
+ },
+ {
+  "start": 1590.2,
+  "text": "Essentially what are microVMs that these Chainguard checks boot up, they are very minimal. We have nothing in there that isn't necessary."
+ },
+ {
+  "start": 1601.4,
+  "text": "So, you need to list everything that the checks need. And in this case, I have popped in Python and pip which is the installer for Python. And if you scroll down, you have a checks section here that has all of the"
+ },
+ {
+  "start": 1616.7,
+  "text": "different checks listed like this as sub items. Each of these have a few things, right? It has a script which is the commands that it's going to run. And then importantly it has this network egress which is where you define which"
+ },
+ {
+  "start": 1633.6,
+  "text": "end points that each of these checks is going to have access to. And so again because we have seen all these attacks right where things have been exfiltrated to different domains we do want to make sure that we're locking down these steps"
+ },
+ {
+  "start": 1647.8,
+  "text": "so that we only are able to connect in each of these steps to a specific end point. And you see that we defined this for each step here. So each of these steps run as an individual isolated VM microVM with all of these"
+ },
+ {
+  "start": 1664.6,
+  "text": "settings. So you can define this depending on you know which step that you want to see. And in fact we do have an egress demo de demo here which we are going to look at in just a little bit."
+ },
+ {
+  "start": 1675.4,
+  "text": "So it's worth spending some time on. You will notice that we haven't defined an egress demo any of this network egress information. Now I'm at the end of the file and it's not defined here."
+ },
+ {
+  "start": 1686.4,
+  "text": "And even if you're not a Python expert, you might understand what it does here. So it's going to run a request to this URL example.com, which of course hasn't been defined as something that it should have access to, which should then expectedly output this"
+ },
+ {
+  "start": 1704.5,
+  "text": "com this text block here. Blocked as expected. This check isn't allowed to reach example.com."
+ },
+ {
+  "start": 1710.2,
+  "text": "So, we're going to have a look at that in just a little minute. But we have now moved, right? So, we go back here. We have now moved our workshop CI file into the Chainguard fold com folder.chain and it called it CI uh.yaml."
+ },
+ {
+  "start": 1725.3,
+  "text": "So, what we're going to do now is we're going to add our Chainguard config folder. And let's then commit that with add Chainguard checks."
+ },
+ {
+  "start": 1737.4,
+  "text": "And then this might not happen on your device. That depends on what your security practice is. Like I sign my commits with gitsign. And that's from Sigstore. So it's a good practice, but it probably won't happen"
+ },
+ {
+  "start": 1753.0,
+  "text": "to all of you. And then we're going to push this upstream to origin and we're going to push add Chainguard checks."
+ },
+ {
+  "start": 1762.3,
+  "text": "There we go. So that's going to push up. And you can see now you can create a pull request by clicking this link. I am going to go ahead and lazily do that using gh. And I'm going to use the --fill. Which picks up the commit"
+ },
+ {
+  "start": 1777.2,
+  "text": "message as its title. And you can do the same in the browser if you want to. You now have your first pull request."
+ },
+ {
+  "start": 1783.6,
+  "text": "And I'm going to open that in a browser. And I hope that this works now. Let's see. Now, are you seeing Yes, you should be seeing a not a GitHub repository yet because it's 404ing, but that should show you the And I think you're seeing what I'm seeing"
+ },
+ {
+  "start": 1803.1,
+  "text": "now. This is now what's been pushed up to my repository. And you can see this is my personal user and the my lab, which is what you should be seeing on yours as well. So, here you go. We now have a pull request open the add"
+ },
+ {
+  "start": 1816.9,
+  "text": "Chainguard checks and you can see that it has been running all of these check the sorry the GitHub actions workflows that came with the repo. So those have all run here in a number of different sections and then"
+ },
+ {
+  "start": 1833.0,
+  "text": "we have the chain checks that are running here and it should be getting done just now. There we go. So you can see all seven checks passed here."
+ },
+ {
+  "start": 1844.3,
+  "text": "It's great. We have everything very happily here. All of these seven checks booted through its own microVM from a warm snapshot and when it's done, the VM is thrown away. Nothing has been carried over from one to the next run."
+ },
+ {
+  "start": 1857.5,
+  "text": "There are no secrets stored anywhere here. If a check needs cloud access, it gets a shortlived token for that request and that's it. And that, should be it. So, this doesn't tell us too much, right? But if you look"
+ },
+ {
+  "start": 1871.6,
+  "text": "down here on the bottom, it says view more details on Chainguard. So, go ahead and click that, and that will take you to the console. And I have a an account set up with Google, so I'm going to log in with that, but you might need"
+ },
+ {
+  "start": 1883.0,
+  "text": "to put in whatever you might have set up as your user. And here you go. We are now seeing that everything is green and everything seems like it ran very nicely. You can click around here and you can see every everything all of the"
+ },
+ {
+  "start": 1900.4,
+  "text": "output and all that. And would you look at this? This is the egress demo that we that we ran. Remember this script with the looking it for the example.com."
+ },
+ {
+  "start": 1911.2,
+  "text": "And if you notice it actually passed, but it says blocked as expected. This check isn't allowed to reach example.com."
+ },
+ {
+  "start": 1919.8,
+  "text": "And it has a URL open error name and service not known. And that is really great because if you then go oh actually I'm going to go in here and then I'm going to go to details and then what you can see here is under network activity"
+ },
+ {
+  "start": 1933.0,
+  "text": "you will see the example.com domain what protocol was used to try to get to it. It tried it twice and it got a deny."
+ },
+ {
+  "start": 1941.0,
+  "text": "So even though it passed and this is the default action that happens in Chainguard checks we want the all of the different tests and all of the different checks that you have running to end up running, but we want"
+ },
+ {
+  "start": 1958.9,
+  "text": "to block all of these potentially malicious actions. And so it's good for you to keep an eye on this to make sure that you know if it's something that you're expecting to you know have some connection to an outbound"
+ },
+ {
+  "start": 1971.3,
+  "text": "you know endpoint. You want to make sure that you're allowing that in your config file because that's that's just the default. That's how we make sure that we're staying safe and keep this kind of secure by default"
+ },
+ {
+  "start": 1986.6,
+  "text": "posture. But I'm going to go back to my console now. Or sorry, not my console. I'm going to go to the terminal. So, we're back here now. And what I'm going to do is that I'm going to test out a different policy for this just to"
+ },
+ {
+  "start": 2000.6,
+  "text": "show you that this is also a thing that you can do. So, if you want to follow along, you can do that. You can also just have a look for now. Oops, accidentally added a backslash. So, there we go. We're in the new branch"
+ },
+ {
+  "start": 2013.3,
+  "text": "policy destroy. And now we're going to copy over our other CI egress fail file to our Chainguard. And then we're going to overwrite in this branch our CI.YAML file. And maybe we have a quick look at it just to make sure that"
+ },
+ {
+  "start": 2033.5,
+  "text": "we are on the same page. So this one is running a policy destroy. And so I'm going to show you this. This is a much shorter Chainguard checks. You will see that we just run one which is the egress demo. So this is one which"
+ },
+ {
+  "start": 2049.0,
+  "text": "tries to reach a host that it hasn't listed again. Right? So egress has pypi.org which is the only host that the check may reach but we're still going to try to reach example.com here in our script. And you will see that under"
+ },
+ {
+  "start": 2062.9,
+  "text": "network we've also added a policy destroy right here. So this is a very much stricter setting which literally the minute that it tries to or the microsecond I guess that it tries to get access to this endpoint we are going"
+ },
+ {
+  "start": 2078.6,
+  "text": "to kill that VM because it's trying to do something malicious. And so this is a way to set a stricter policy on your checks. And so I wanted to illustrate this for you all today."
+ },
+ {
+  "start": 2091.0,
+  "text": "So what we'll do here is we say we try policy destroy. So we're just going to commit everything and then call it that. And you can see that it got signed. We're going to get push this the upstream and we're going to call this"
+ },
+ {
+  "start": 2106.5,
+  "text": "branch policy destroy. So we're pushing that and then we're going to create another repo. No, sorry, PR. Create and then --fill."
+ },
+ {
+  "start": 2118.5,
+  "text": "So, we're creating another PR and I'll go back to my GitHub. Hopefully, you can see the Git. Oh, no. There's our GitHub. We go back to the pull request."
+ },
+ {
+  "start": 2129.8,
+  "text": "We have a new policy here. Destroy that's open. Try policy destroy, it says. And we're running now. You can see we still have the, you know, we could have removed these CI tests, the other ones, I guess, that we have"
+ },
+ {
+  "start": 2142.8,
+  "text": "running here. But you will see that, oh, there we go. Failing. After 12 seconds, our presubmit CI egress demo failed. And if we go in here, you will see that there's not too much information in the GitHub. And you know,"
+ },
+ {
+  "start": 2158.6,
+  "text": "once again, it's this is you know, something that we're still actively developing. And so I want to make sure that you're all understanding how this works. And so in here you will see that you know the failed jobs was egress demo which"
+ },
+ {
+  "start": 2174.6,
+  "text": "failed at after 10 seconds on step zero. And so we can go in there and we can look at this step zero here and you will see that it says no output was recorded for this step because it killed the VM right when it was trying to get"
+ },
+ {
+  "start": 2189.8,
+  "text": "to example.com. And so, I will say that, it used to display a message here that said that the problem was that there was a network connection that wasn't allowed. Again, this product is in beta, so things change from test to"
+ },
+ {
+  "start": 2207.6,
+  "text": "test. So, sometimes it shows something and sometimes it doesn't. But you will be able to see here that this failed. You can obviously like drill down into all of these different timelines and see exactly that"
+ },
+ {
+  "start": 2222.3,
+  "text": "the outcome failed and all of these things. So this is a way to just say that you know once you have one of these checks in place that maybe you want to make sure that those run first you want to kill the VM immediately if it"
+ },
+ {
+  "start": 2238.4,
+  "text": "tries to reach out. You can think of what this would have meant for something like WFX loot. You know the whole job of that attack was to get secrets out. And so if you would have had no outbound endpoints that you could get to destroy"
+ },
+ {
+  "start": 2254.2,
+  "text": "it would have destroyed the VM before the first attempt to phone home had even started the run here. So this is truly like trying to keep things as safe as possible, right? Secure by default and that is how we operate here,"
+ },
+ {
+  "start": 2272.3,
+  "text": "right? Now we're back here and I'm going to go ahead and switch back to our original add Chainguard check. So we're back to the you know our comm that we were working on. And I'm going to take a pause here because let's"
+ },
+ {
+  "start": 2289.0,
+  "text": "let's stop and breathe. We've done a lot even though we haven't done maybe too much. We've only copied into two commit files but or to get to two Chainguard checks config files but just to be clear what is it"
+ },
+ {
+  "start": 2306.6,
+  "text": "that we've done right we've run your CI on your pull request in a hardened microVM defined by a file in your repo this makes sure that you're storing no secrets there were no secrets in any of that and if you drill down into these"
+ },
+ {
+  "start": 2320.0,
+  "text": "these reports on git github you will see that there's no you know, environment variables saved. There are no keys that you need to put in there. No access to your to your GitHub or anything like that. So, that's really cool,"
+ },
+ {
+  "start": 2336.6,
+  "text": "right? That's really great for running your CI like that. But now, that's not really how it works when we're doing our agentic development, right? Like we're sitting here as a engineers. We have, you know, multiple client, multiple Claude clients or"
+ },
+ {
+  "start": 2350.3,
+  "text": "whatever you might have running and developing. You want to make sure that you can run those checks before you push, you know, and maybe more importantly that your agent can as well."
+ },
+ {
+  "start": 2360.8,
+  "text": "So, we are going to move on to Chainguard workspaces. And to be clear, check runs each CI step in a hardened microVM exactly like our workspaces product with no long-lived secrets inside."
+ },
+ {
+  "start": 2376.5,
+  "text": "And we wanted to make this workspaces product experience available to you as well. And so this was actually included when you set up you ran the chainctl develop init that actually also turned on workspaces. And so we wanted today to"
+ },
+ {
+  "start": 2390.2,
+  "text": "just give you know an experience also of running this. And so just make sure now that you are back if you want to follow along please feel free to do that. You should now be back on the add Chainguard checks branch"
+ },
+ {
+  "start": 2405.0,
+  "text": "otherwise run the git switch add Chainguard checks again right here. And then what we're going to do is we're going to say chainctl develop and then we're going to add env default because we haven't defined anything about what our"
+ },
+ {
+  "start": 2417.7,
+  "text": "environment looks like. So we're going to boot that up. And then what is happening? Oh, I got a problem. Because in your free tier, you only have one access to one running workspace at a time. So you're actually going to get"
+ },
+ {
+  "start": 2436.2,
+  "text": "to see what that looks like. A little early here. I forgot to shut down the running one. So, we have under chainctl develop a num number of commands and so one of them is chainctl develop ls which shows you all the running"
+ },
+ {
+  "start": 2452.5,
+  "text": "VMs and we're going to remove this one. So there we go. Now I have deleted it. Let me clear that so that it's clear what we're doing. So again, I'm going to run chainctl develop --env."
+ },
+ {
+  "start": 2468.6,
+  "text": "And that sets us up with a default environment that's going to you know create this whole this whole setting for us."
+ },
+ {
+  "start": 2480.3,
+  "text": "And so here we go. It's saying that it created this VM for us and it started it up in 8.4 seconds. We have a microVM running right here. And so now we're inside of this workspace."
+ },
+ {
+  "start": 2494.9,
+  "text": "Beautiful. You have access to your repository exact the way that it was when we set up the workspace. So it t it takes any uncommitted changes and everything with it into this VM and it sets it up. You're all set up with"
+ },
+ {
+  "start": 2509.8,
+  "text": "git in here. So you're already authenticated. And this is the really cool part of it, right? So if you look up here, you will see that GitHub has been authenticated as myself through the GitHub app. So you're able to act as"
+ },
+ {
+  "start": 2525.2,
+  "text": "yourself inside of this VM already. Chainguard has been set up. So Chainctl will run beautifully in here. Your MCP will act as you with all the capabilities. And if you have Claude and you have run Claude Code on your in"
+ },
+ {
+  "start": 2538.6,
+  "text": "your terminal, it's also going to inject the login for Claude into this environment. It's not keeping any of these secrets available, but it's keeping it's it injects it at the points that it needs it. So we're going to look"
+ },
+ {
+  "start": 2553.7,
+  "text": "at this. This is a full Linux microVM up in whatever what did we say here that it took 8.4 seconds. It's pretty impressive. And my working tree then is fully synced in here. All my changes."
+ },
+ {
+  "start": 2565.3,
+  "text": "There's nothing to clone. You're all ready to go. And like I said, there are no long-lived credentials available in here for any malicious actors to be able to steal, right? And that's also what makes workspaces great"
+ },
+ {
+  "start": 2576.5,
+  "text": "microVMs for our checks to run. And speaking of our checks, so inside of Chainguard Workspaces, there's a command run CI available that you can run. And this is running the same checks from the pull request, but it runs it here"
+ },
+ {
+  "start": 2594.0,
+  "text": "against the code that is sitting in this in this repository that is inside of the VM. So if we're making edits to this code inside of the VM and then we run CI, it's going to run it on that code that you have built and it's you know"
+ },
+ {
+  "start": 2610.2,
+  "text": "not even committed yet. So it allows you to do some more sort of iterative development right here very quickly."
+ },
+ {
+  "start": 2617.8,
+  "text": "And you can fix your code, you can you can change things and you can do everything as you would in your own session. And here you go. So, we're passing everything all of our things here in 35 seconds beautifully. And"
+ },
+ {
+  "start": 2631.4,
+  "text": "I'm sure you've seen a pull request like this before, right? Like fix CI, fix CI again, fix again. And that's what we're trying to avoid here. We want to make sure that, you know, you don't have to push and wait and see the result and"
+ },
+ {
+  "start": 2643.2,
+  "text": "then go back and then update your settings. Here you see the failure before you even commit. Right? So it's really cool. It works a little bit like tmux. So if you press control and then the end bracket, you get to this"
+ },
+ {
+  "start": 2658.0,
+  "text": "session menu and you can press C to create a new shell, which then boots up a second shell. So you can actually have up to nine shells running at the same time. If I do control and end bracket again, I can click one and then"
+ },
+ {
+  "start": 2671.9,
+  "text": "I'm back in the same one that we were in before. So, it's really nice once you get used to this to kind of get to playing around here a little bit. Right. So, now let's do something else that's really cool."
+ },
+ {
+  "start": 2687.5,
+  "text": "I'm going to run this little thing here, which is a just a command that breaks my code. So I'm replacing a tag that's supposed to make it lowercase to just a regular tag which removes the case insensitivity and"
+ },
+ {
+  "start": 2707.2,
+  "text": "makes it case sensitive. And so if I run CI now, it's going to stop the test because it notices that something is wrong with my code, which is, you know, how good test is set up. There we go. It fails immediately and beautifully and"
+ },
+ {
+  "start": 2721.9,
+  "text": "very quickly. Now, what's really cool is that I can run Claude in here and it will have access to my user, but I can also run it with saying dangerously skip permissions because we're inside of exactly a sandboxed VM that has, you know, a"
+ },
+ {
+  "start": 2746.8,
+  "text": "restriction on all of the different things that it can do. So we're inside of here and we can say run CI shows the tests are failing."
+ },
+ {
+  "start": 2757.0,
+  "text": "The tests are in the spec. Fix the code then rerun run CI until it green. And because we're running this as a microVM, right? It's we can run it in this sort of dangerously skipping permissions. But we can also control"
+ },
+ {
+  "start": 2777.7,
+  "text": "bracket like I did before and then I can detach and you can just press enter here. You can see that you can move in this menu but I can just detach and what happens is that now I'm outside of this development VM right that we're"
+ },
+ {
+  "start": 2791.9,
+  "text": "running and you can close down your laptop. It will keep running Claude inside of that VM and it will keep running until you know until it's done but you can keep it o open and running for 24 hours. So say that I"
+ },
+ {
+  "start": 2805.2,
+  "text": "walked away, I had to close down my laptop. The session is still running and the list says that it's you know if I do chainctl develop ls which shows us which running VMs we have on this computer it will say running busy check"
+ },
+ {
+  "start": 2819.6,
+  "text": "run as of 19:46 which is the local time here in Denmark where I am. So that's really cool right? If I want to reconnect to it, I can say chainctl develop because I only have one of them running. But if I have multiple ones, I"
+ },
+ {
+  "start": 2834.4,
+  "text": "would take the name of it and then I would put that in there. And then it reconnects to my environment. And boom, I can now see that Claude worked for 1 minute and four sec seconds and it fixed my CI and everything is beautifully done. And"
+ },
+ {
+  "start": 2850.5,
+  "text": "it tested it. It ran my runci until I was completely done. So that's really cool. Claude kept working without me. If it had would have loaded one of those poison skills or gone looking for my keys, they wouldn't"
+ },
+ {
+  "start": 2864.2,
+  "text": "have been in here. There's nothing in here that would have been dangerous for it to get a hold of. And it's the same type of protection that makes these workspaces great to work with in Chainguard checks. So let me exit here. And"
+ },
+ {
+  "start": 2877.4,
+  "text": "you already saw me do this. I need to exit both of my shells. You already saw me do this, but I'm doing it again. We're doing chainctl develop ls."
+ },
+ {
+  "start": 2886.8,
+  "text": "And then you see the name of it. You can say chainctl develop rm mild-canyon. And that removes our microvm when we're ready and say that we're done with our development."
+ },
+ {
+  "start": 2902.3,
+  "text": "So, this is really cool. I think I'm going to go back to my slides. I hope that you see my slides."
+ },
+ {
+  "start": 2909.8,
+  "text": "I'm going to skip through all of these things. I just wanted to, you know, mention the sort of three things to take away here. You know, these attacks that we've talked about, they share a pattern. There's someone else's"
+ },
+ {
+  "start": 2923.3,
+  "text": "code. Long-lived secrets and open network checks take all three away from CI, right? It isolates these VMs. It doesn't store secrets. There's no network by default. You set it up today."
+ },
+ {
+  "start": 2936.6,
+  "text": "And you can run it on any repository that you're that you have running. So I would encourage you to just test it out, see how it works. Please be in touch with me on LinkedIn or you know through email and let me know how it"
+ },
+ {
+  "start": 2948.7,
+  "text": "works for you. Workspaces does the same right before you push you can run this runci inside of workspaces. You can test it. You can fire up your Claude and you can have Claude work inside of that. You can get commit from the"
+ },
+ {
+  "start": 2962.2,
+  "text": "the work environment in the workspace that you have. And it's really cool. I really am excited about these two products and I'm really excited to get your hands on them and having you test them out and letting me"
+ },
+ {
+  "start": 2976.2,
+  "text": "know how that works for you. So, what's next? Keep using checks on your repos. It's on the free plan. You have all these hours that you can use. You're going to be able to rewatch this webinar if you want to go through all of the"
+ },
+ {
+  "start": 2988.0,
+  "text": "commands again. If you have questions later, we have a community Slack. I think that's in the resources in the interface that we're inside here. So I hope that that will work for you. And the next learning"
+ },
+ {
+  "start": 3001.8,
+  "text": "lab is in December topic to be announced. So make sure that you keep checking on it and connect with me on LinkedIn through that QR code that's right there and my name is pretty unique on LinkedIn. So you should be able to"
+ },
+ {
+  "start": 3013.5,
+  "text": "find me pretty easily. And finally, here we are. You are now in this very exciting moment. This is the very first time that we're doing this. We have a skill badge that you get to add to your LinkedIn. It's the secure by default"
+ },
+ {
+  "start": 3027.8,
+  "text": "agent workflow skill now that you've walked through all of this together with us. There have been questions that have been answered from all of the demoing and all of the walking around here and like looking through the"
+ },
+ {
+  "start": 3040.7,
+  "text": "slides as well. So, pop in on this QR code onto the page that will pop up on your phone. And then answer the questions that will pop up and hopefully that will take you to a place where you are going to be able to"
+ },
+ {
+  "start": 3059.0,
+  "text": "get a Credly badge that you can add to your LinkedIn profile and like I said if you put it up there what we will do as the dev team we're going to repost everyone who shares today so you will get lots and lots of visibility for"
+ },
+ {
+  "start": 3073.5,
+  "text": "this you know you've accomplished this thing today you've sat through this session and you get this skill badge to really prove that you have developed a new skill. And just to make sure that you"
+ },
+ {
+  "start": 3089.4,
+  "text": "get to see how this works, once you get to the page that is there and maybe Algra, we can put the link in the chat if it's not already in there. Oh, that's perfect. I see that it's in there. Great. That's super. What you"
+ },
+ {
+  "start": 3105.4,
+  "text": "do is that you have to sign in again. It's a lot of signing in. I'm going to sign in with Google because it's easy."
+ },
+ {
+  "start": 3112.4,
+  "text": "And then I have already signed up for this particular course. I did not pass. So what you want to do is that you're going to it's going to pop up like this a badge quiz. You press start and then you go through each of"
+ },
+ {
+  "start": 3128.8,
+  "text": "these questions. Where does each Chainguard check run? And you answer each of these questions. And I'm obviously not going to answer them now in front of you because then it removes the purpose of this thing in the"
+ },
+ {
+  "start": 3142.1,
+  "text": "in the first place, but once you get to the final here and you have passed at least five of the six questions, you're going to get your badge and it's going to come in your email. You have to accept it and then"
+ },
+ {
+  "start": 3154.3,
+  "text": "you can post it to LinkedIn. And we're going to be keeping an eye out, but feel free to send it my way too. We're really excited. Again, it's provided by Credly. So the email will come from them and it has a page like this that"
+ },
+ {
+  "start": 3168.0,
+  "text": "you land on. We have also a number of other badges that you can also earn through our courses but this one in particular is obviously interesting because of today's particular subject that we've been running with you. So"
+ },
+ {
+  "start": 3185.7,
+  "text": "hopefully you're all doing it now. That's the idea anyway. So, please feel free to sit there and answer those questions. We're excited to see badges come out. And yeah, let's see."
+ },
+ {
+  "start": 3199.8,
+  "text": "Let's go back to my slides. Again, that's the QR code just to make sure that you're all getting to the correct page. And that should be it. Let me do that. So, then we have questions. And again, I put the links here also for"
+ },
+ {
+  "start": 3223.0,
+  "text": "the particular products that you might be interested in checking out. So there's lots and lots of documentation. I will I will definitely say please make sure to check out our documentation. If you find"
+ },
+ {
+  "start": 3240.1,
+  "text": "something that's not great, product is still in beta. We're working on making things better. So do let us know if something's unclear, if something isn't working the way that you expected it to."
+ },
+ {
+  "start": 3251.4,
+  "text": "Because these things will help us understand how to make this product better for you. Because that's truly the whole point of building these tools in the first place."
+ },
+ {
+  "start": 3264.4,
+  "text": "Right? So questions is my question now. Now, let me see if I understand how this interface works because I think you might have asked questions and yes, you have. I can see questions in the Q&A and feel free"
+ },
+ {
+  "start": 3279.8,
+  "text": "to drop other questions that you may have. I might not get to all of them because we ran over just ever so slightly, but let me check. So the first question is as a part of my question oh maybe that's a oh curious if there are plans"
+ },
+ {
+  "start": 3299.2,
+  "text": "to do things like credential proxying of some sort so you can still be able to provide credentials without them sitting in the microVM. So we do this the security model here right is to keep real credentials sitting outside and"
+ },
+ {
+  "start": 3313.7,
+  "text": "mediate access while checking the runs rather than leave long-lived secrets inside of the VM. But we do it depends on what you are interested in. And please you know feel free to reach out to me and talk about what"
+ },
+ {
+  "start": 3327.7,
+  "text": "what the credentials are. If you do go to the documentation there is there are a lot of instructions there about certain ways that you can you know there are certain services that you might need to provide credentials for"
+ },
+ {
+  "start": 3340.8,
+  "text": "that will get injected as well. I think we have some cloud providers that sort of thing so that you can actually operate within the workspaces product with that. But I you know if there's anything I mean it's very it's"
+ },
+ {
+  "start": 3356.6,
+  "text": "very general the question so it sort of depends on which credential you know you're thinking about and what that will look like. So yeah, so we do I believe cover Google Cloud, AWS, Azure, for now. I"
+ },
+ {
+  "start": 3374.4,
+  "text": "think arbitrary credentials, I'm not 100% sure what that looks like and maybe that's something that we can discuss a little further. So feel free to reach out to me on LinkedIn about that. Oh yeah, okay. So I see the next"
+ },
+ {
+  "start": 3390.7,
+  "text": "question now. Does Chainguard check support more generic credentials? I see it does workload identities via major cloud providers, but what about other services we need to authorize with? So yeah that I guess that goes to the same question, right? Like"
+ },
+ {
+  "start": 3407.8,
+  "text": "I think it depends on what it is that you need and how we can make that happen. If you have a bit more specifics about that, I think it might be really good to discuss that and understand a little bit more. Yeah,"
+ },
+ {
+  "start": 3422.6,
+  "text": "I just saw your comment here. Your question order got inverted. I think I think you're on to something. I will actually investigate a little bit about how the checks credentials get would get injected. Because I assume that you're thinking"
+ },
+ {
+  "start": 3439.7,
+  "text": "of something like a deployment or something like that which obviously we would be supporting. I mean otherwise the it wouldn't make sense to have this product in the first place. So but check out the documentation to begin"
+ },
+ {
+  "start": 3453.0,
+  "text": "with and we can chat more about that as well. And then I have a question from Daniel. Are malicious instructions installs always catchable by human review? That's a very esoteric question. [laughter] I will say I"
+ },
+ {
+  "start": 3470.1,
+  "text": "think I think I don't think human review can guarantee catching every malicious instruction, right? Like a lot of the a lot of the malicious instructions that we see are coming in form of you know base64 strings and all kinds of things that aren't human"
+ },
+ {
+  "start": 3484.5,
+  "text": "legible necessarily. Our skills hardening process that we have and this will be a separate in a different learning lab combines automated and AI evaluated review with sort of going through a number of different"
+ },
+ {
+  "start": 3501.2,
+  "text": "steps. Obviously, there's some secret sauce in there that that we're not going to give away, but you know, it's risk reduction I think we need to think about at this point rather than perfect detection. What we do when"
+ },
+ {
+  "start": 3513.8,
+  "text": "we do the skills hardening is obviously also run through the just like we do with our other products, right? We rebuild from source, we do the same thing with the skills. So looking through the actual code that runs inside"
+ },
+ {
+  "start": 3525.1,
+  "text": "of your skill and making sure that that's actually not doing malicious or semi-malicious actions, right? Because obviously there's what we here at Chainguard call greyware as well, which is, you know, it does what it says"
+ },
+ {
+  "start": 3541.7,
+  "text": "on the tin, but it's doing malicious things even though it says that it does malicious things. So, we're definitely, looking at that, and all of that. So, yeah, that's, that's it. I don't see any"
+ },
+ {
+  "start": 3558.1,
+  "text": "other questions here in the Q&A. So, thank you all so much for joining. We're just on time here. It's 8:00 PM. I hope you all got your, badges. I'm going to go straight onto LinkedIn and have a look and see how many of you have shared"
+ },
+ {
+  "start": 3571.8,
+  "text": "your badges. So, make sure that you get it done. We're gonna we're going to repost it. So, make sure that you post it to your LinkedIn. We're very excited to see you all, engaging with these products. And like I said, I"
+ },
+ {
+  "start": 3585.0,
+  "text": "will go back again to, this connect with me slide. Please feel free to reach out to me, especially now that these products are in beta. We're very interested in hearing feedback from all of you on, how it works for you."
+ },
+ {
+  "start": 3597.2,
+  "text": "Thank you all so much for joining today and it's dinner time over here. So, have a good night, day, morning, wherever you may be in the world. Thank you so much for joining."
+ }
+]
